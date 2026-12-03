@@ -1,0 +1,5 @@
+This package was built from:
+  client  https://github.com/subspace-foundation/dare-client/tree/e95f81c766f99c835df3ddf3d6477b7fffb1fd96
+  core    https://github.com/subspace-foundation/oss-core/tree/10723e4c1dec197b9b6f1834371c6c5e0dde7408
+The client is GPL-2.0-or-later (LICENSE); the core crates are MIT (their LICENSE files).
+It is a fork of DangerMouse's Open SubSpace client, https://github.com/DangerMouseUK/oss-client
